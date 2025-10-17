@@ -1,0 +1,23 @@
+{
+  "name": "Tab Audio → Text via Deepgram",
+  "description": "Nghe âm thanh của tab và in text (Deepgram)",
+  "version": "1.0",
+  "manifest_version": 3,
+  "permissions": ["tabCapture", "desktopCapture", "offscreen", "storage", "commands", "tabs", "activeTab"],
+  "host_permissions": ["*://api.deepgram.com/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Start / Stop Transcribe"
+  },
+  "commands": {
+    "toggle-transcribe": {
+      "suggested_key": {
+        "default": "Ctrl+B",
+        "mac": "Command+B"
+      },
+      "description": "Bắt đầu hoặc dừng nghe âm thanh tab"
+    }
+  }
+}
